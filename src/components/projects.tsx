@@ -3,6 +3,7 @@
 import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Github, ExternalLink } from "lucide-react"
+import Image from 'next/image';
 
 export default function Projects() {
   const projects = [
@@ -69,10 +70,12 @@ export default function Projects() {
                 <Card className="bg-transparent border-gray-700 overflow-hidden group">
                   <CardContent className="p-0">
                     <div className="relative overflow-hidden">
-                      <img
+                      <Image
                         src={project.image || "/placeholder.svg"}
                         alt={project.title}
-                        className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500 "
+                        width={1200}
+                        height={600}
+                        className="object-cover group-hover:scale-105 transition-transform duration-500 "
                       />
                       <div className="absolute inset-0 bg-lime-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                     </div>

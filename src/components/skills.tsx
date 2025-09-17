@@ -1,6 +1,7 @@
 "use client"
 
 import { Card, CardContent } from "@/components/ui/card"
+import Image from "next/image"
 
 export default function Skills() {
   const skills = [
@@ -33,10 +34,12 @@ export default function Skills() {
             >
               <CardContent className="p-6 text-center">
                 <div className="mb-4 flex justify-center">
-                  <img
+                  <Image
                     src={skill.icon || "/placeholder.svg"}
                     alt={`${skill.name} icon`}
-                    className="w-16 h-16 group-hover:scale-110 transition-transform duration-300"
+                    width={64}
+                    height={64}
+                    className="group-hover:scale-110 transition-transform duration-300"
                   />
                 </div>
                 <p className="font-mono font-semibold text-gray-700 group-hover:text-lime-400 transition-colors">

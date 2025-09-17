@@ -1,7 +1,6 @@
 "use client"
 
 import { Card, CardContent } from "@/components/ui/card"
-import { Button } from "@/components/ui/button"
 import { Mail, Linkedin, Github, Instagram, Send } from "lucide-react"
 
 export default function Contact() {
@@ -42,7 +41,7 @@ export default function Contact() {
             <div className="hidden sm:block h-px flex-1 bg-lime-500"></div>
           </div>
           <p className="text-gray-700 text-lg mt-4 max-w-2xl mx-auto">
-            I'm always open to discussing new opportunities, collaborations, or just having a chat about technology and
+            I&apos;m always open to discussing new opportunities, collaborations, or just having a chat about technology and
             machine learning.
           </p>
         </div>
