@@ -94,7 +94,7 @@ export default function Contact() {
         </div>
 
         <div className="text-center mt-12 pt-8 border-t border-slate-700">
-          <p className="text-gray-400">© 2024 Dhia Tawakalna. Built with React & Tailwind CSS.</p>
+          <p className="text-gray-400">© 2025 Portofolio Dhia Tawakalna.</p>
         </div>
       </div>
     </section>

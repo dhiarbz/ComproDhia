@@ -8,13 +8,13 @@ export default function Projects() {
   const projects = [
     {
       id: 1,
-      title: "Mental Health Chatbot",
+      title: "MemeAI Chatbot",
       description:
-        "Developed a Mental Health Chatbot using TensorFlow Keras and deployed it with Streamlit for an interactive web-based interface.",
-      image: "/assets/chatbot.jpeg",
-      technologies: ["Python", "TensorFlow", "Streamlit"],
-      githubUrl: "https://github.com/dhiarbz/chatbot-mental-health",
-      liveUrl: "https://chatbot-mental-health-cjhxhjcudvhnpcueqb3en9.streamlit.app",
+        "Developed a Meme Chatbot using GPT5 and deployed it with Flask and ReactJS for an interactive web-based interface.",
+      image: "/assets/chatbot.png",
+      technologies: ["Python", "ReactJS", "Flask"],
+      githubUrl: "https://github.com/dhiarbz/Chatbot-Jokes",
+      liveUrl: "#",
     },
     {
       id: 2,
@@ -29,22 +29,21 @@ export default function Projects() {
     {
       id: 3,
       title: "KriptoCalc",
-      description:
-        "A fully responsive e-commerce website clone built with modern web technologies. Features include product showcase, responsive design, and modern UI/UX.",
-      image: "/assets/image.png",
-      technologies: ["HTML", "CSS", "Tailwind CSS"],
+      description: "KriptoCalc is an all-in-one crypto calculator featuring a currency converter, a profit/loss calculator, a position size calculator, and a DCA calculator to support your crypto trading strategy.",
+      image: "/assets/kripto.png",
+      technologies: ["NextJS", "Tailwind CSS"],
       githubUrl: "https://github.com/dhiarbz/kripto-calc",
-      liveUrl: "#",
+      liveUrl: "https://kripto-calc-24o4z05gp-111202214675-8344s-projects.vercel.app/",
     },
     {
       id: 4,
-      title: "Chabot Jokes",
+      title: "Website ITC 2024",
       description:
-        "A Food Delivery AI Startup's fully responsive website, built using HTML5, CSS3, and JavaScript with modern design principles.",
-      image: "/food-delivery-website-with-modern-design.jpg",
+        "A Fullstack web application for the IT Competition event at Universitas Dian Nuswantoro, built with HTML, CSS, and JavaScript.",
+      image: "/assets/itc.png",
       technologies: ["HTML", "CSS", "JavaScript"],
-      githubUrl: "https://github.com/prakash-naikwadi/omnifood-start-up-html-css-js",
-      liveUrl: "https://omnifood-ai-startup.netlify.app/",
+      githubUrl: "#",
+      liveUrl: "https://itc.hmtiudinus.org/",
     },
   ]
 

@@ -37,14 +37,14 @@ export default function Hero() {
                 DHIA TAWAKALNA.
               </h1>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-lime-700 leading-tight">
-                Machine Learning Engineer.
+                Software Engineer.
               </h2>
             </div>
 
             <p className="text-gray-600 text-lg leading-relaxed max-w-2xl">
               I am currently a sixth-semester Informatics Engineering student at Universitas Dian Nuswantoro, where I am
               building a strong foundation in technology while actively engaging in real-world projects. I have a strong
-              interest in Machine Learning technologies and Data Engineering.
+              interest in Software Engineering.
             </p>
 
             <div className="bg-lime-100 border-2 border-lime-600 rounded-lg p-4 inline-block">
