@@ -1,11 +1,13 @@
 "use client"
 
-import { Card, CardContent } from "@/components/ui/card"
-import { Button } from "@/components/ui/button"
-import { Github, ExternalLink } from "lucide-react"
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Github, ExternalLink } from "lucide-react";
 import Image from 'next/image';
+import { useState } from "react";
 
 export default function Projects() {
+  const [activeProject, setActiveProject] = useState("All")
   const projects = [
     {
       id: 1,
@@ -16,6 +18,7 @@ export default function Projects() {
       technologies: ["Python", "ReactJS", "Flask"],
       githubUrl: "https://github.com/dhiarbz/Chatbot-Jokes",
       liveUrl: "#",
+      category: "Machine Learning",
     },
     {
       id: 2,
@@ -26,6 +29,7 @@ export default function Projects() {
       technologies: ["Python", "Flask"],
       githubUrl: "https://github.com/dhiarbz/Rekomendasi-Resep",
       liveUrl: "https://github.com/dhiarbz/Rekomendasi-Resep",
+      category: "Machine Learning",
     },
     {
       id: 3,
@@ -35,6 +39,7 @@ export default function Projects() {
       technologies: ["NextJS", "Tailwind CSS"],
       githubUrl: "https://github.com/dhiarbz/kripto-calc",
       liveUrl: "https://kripto-calc-24o4z05gp-111202214675-8344s-projects.vercel.app/",
+      category: "Web",
     },
     {
       id: 4,
@@ -45,8 +50,14 @@ export default function Projects() {
       technologies: ["HTML", "CSS", "JavaScript"],
       githubUrl: "#",
       liveUrl: "https://itc.hmtiudinus.org/",
+      category: "Web"
     },
   ]
+
+  const categories = ["All", "Machine Learning", "Web"]
+  const filteredProjects = 
+    activeProject === "All" ? projects : projects.filter((project) =>
+    project.category === activeProject)
 
   return (
     <section id="projects" className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-gray-50 to-gray-100">
@@ -57,10 +68,26 @@ export default function Projects() {
             <h2 className="text-4xl font-bold text-lime-700">My Projects</h2>
             <div className="hidden sm:block h-px flex-1 bg-lime-500"></div>
           </div>
+          <div className="flex flex-wrap justify-center gap-4 mb-12">
+            {categories.map((category) => (
+            <Button
+              key ={category}
+              onClick={() => setActiveProject(category)}
+              variant= {activeProject === category ? "default" : "outline"}
+              className={`px-6 py-2 rounded-full transition-all duration-300 ${
+                activeProject === category
+                ? "bg-lime-600 text-white hover:bg-lime-700 shadow-lg"
+                : "border-lime-600 text-lime-700 hover-bg-lime-50 bg-transparent"
+              }`}
+              >
+              {category}
+            </Button>
+            ))}
+          </div>
         </div>
 
         <div className="space-y-20">
-          {projects.map((project, index) => (
+          {filteredProjects.map((project, index) => (
             <div
               key={project.id}
               className={`grid lg:grid-cols-2 gap-12 items-center ${index % 2 === 1 ? "lg:grid-flow-col-dense" : ""}`}
