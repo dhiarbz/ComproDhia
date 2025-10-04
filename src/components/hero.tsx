@@ -5,6 +5,7 @@ import type React from "react"
 import { Github, Linkedin, Instagram, Mail, ArrowDown } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import Image from "next/image"
+import { TypeAnimation } from "react-type-animation"
 
 export default function Hero() {
   const socialLinks = [
@@ -33,9 +34,19 @@ export default function Hero() {
           <div className="space-y-8">
             <div className="space-y-4">
               <p className="text-lime-700 font-mono text-lg font-semibold">Hi, my name is</p>
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
-                DHIA TAWAKALNA.
-              </h1>
+              <div className="text-lg sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+              <TypeAnimation
+                sequence={[
+                  // Same substring at the start will only be typed out once, initially
+                  'Dhia Tawakalna',
+                  1000, 
+                ]}
+                wrapper="span"
+                speed={50}
+                style={{ fontSize: '1em', display: 'inline-block' }}
+                repeat={Infinity}
+              />
+              </div>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-lime-700 leading-tight">
                 Software Engineer.
               </h2>
@@ -99,7 +110,7 @@ export default function Hero() {
                   />
                 </div>
               </div>
-              <div className="absolute -bottom-4 -right-4 w-16 h-16 bg-lime-600 rounded-full flex items-center justify-center">
+              <div className="animate-bounce absolute -bottom-4 -right-4 size-14 bg-lime-600 rounded-full flex items-center justify-center">
                 <ArrowDown className="text-white" size={24} />
               </div>
             </div>
